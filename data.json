@@ -1,0 +1,313 @@
+{
+  "ipList": [
+    {
+      "createdAt": "2025-10-19T02:11:59.370Z",
+      "id": 1760839919370,
+      "name": "Студнев",
+      "phone": ""
+    }
+  ],
+  "orders": {
+    "1753251248880": [],
+    "1753255234125": []
+  },
+  "pvzList": [
+    {
+      "address": "М",
+      "createdAt": "2025-07-23T07:20:34.125Z",
+      "id": 1753255234125,
+      "ipId": 1753253552049
+    },
+    {
+      "address": "Грина 11Б",
+      "createdAt": "2025-10-19T02:12:12.092Z",
+      "id": 1760839932092,
+      "ipId": 1760839919370
+    }
+  ],
+  "modelsDatabase": [
+    {
+      "brand": "Apple",
+      "color": "Натуральный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045632,
+      "memory": "512GB",
+      "model": "iPhone",
+      "productLine": "16 Pro"
+    },
+    {
+      "brand": "Apple",
+      "color": "Черный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045633,
+      "memory": "512GB",
+      "model": "iPhone",
+      "productLine": "16 Pro"
+    },
+    {
+      "brand": "Apple",
+      "color": "Белый титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045634,
+      "memory": "512GB",
+      "model": "iPhone",
+      "productLine": "16 Pro"
+    },
+    {
+      "brand": "Apple",
+      "color": "Песочный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045635,
+      "memory": "512GB",
+      "model": "iPhone",
+      "productLine": "16 Pro"
+    },
+    {
+      "brand": "Apple",
+      "color": "Натуральный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045636,
+      "memory": "1TB",
+      "model": "iPhone",
+      "productLine": "16 Pro"
+    },
+    {
+      "brand": "Apple",
+      "color": "Черный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045637,
+      "memory": "1TB",
+      "model": "iPhone",
+      "productLine": "16 Pro"
+    },
+    {
+      "brand": "Apple",
+      "color": "Белый титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045638,
+      "memory": "1TB",
+      "model": "iPhone",
+      "productLine": "16 Pro"
+    },
+    {
+      "brand": "Apple",
+      "color": "Песочный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045639,
+      "memory": "1TB",
+      "model": "iPhone",
+      "productLine": "16 Pro"
+    },
+    {
+      "brand": "Apple",
+      "color": "Натуральный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045640,
+      "memory": "512GB",
+      "model": "iPhone",
+      "productLine": "16 Pro Max"
+    },
+    {
+      "brand": "Apple",
+      "color": "Черный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045641,
+      "memory": "512GB",
+      "model": "iPhone",
+      "productLine": "16 Pro Max"
+    },
+    {
+      "brand": "Apple",
+      "color": "Белый титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045642,
+      "memory": "512GB",
+      "model": "iPhone",
+      "productLine": "16 Pro Max"
+    },
+    {
+      "brand": "Apple",
+      "color": "Песочный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045643,
+      "memory": "512GB",
+      "model": "iPhone",
+      "productLine": "16 Pro Max"
+    },
+    {
+      "brand": "Apple",
+      "color": "Натуральный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045644,
+      "memory": "1TB",
+      "model": "iPhone",
+      "productLine": "16 Pro Max"
+    },
+    {
+      "brand": "Apple",
+      "color": "Черный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045645,
+      "memory": "1TB",
+      "model": "iPhone",
+      "productLine": "16 Pro Max"
+    },
+    {
+      "brand": "Apple",
+      "color": "Белый титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045646,
+      "memory": "1TB",
+      "model": "iPhone",
+      "productLine": "16 Pro Max"
+    },
+    {
+      "brand": "Apple",
+      "color": "Песочный титан",
+      "createdAt": "2025-10-10T22:40:45.632Z",
+      "id": 1760136045647,
+      "memory": "1TB",
+      "model": "iPhone",
+      "productLine": "16 Pro Max"
+    }
+  ],
+  "storesDatabase": [
+    {
+      "createdAt": "2025-10-19T02:13:53.030Z",
+      "deliveryNotes": "",
+      "id": 1760840033030,
+      "name": "Global trade",
+      "notes": "",
+      "type": "bad"
+    },
+    {
+      "createdAt": "2025-10-19T02:14:28.300Z",
+      "deliveryNotes": "",
+      "id": 1760840068300,
+      "name": "Yabloko Store",
+      "notes": "",
+      "type": "bad"
+    },
+    {
+      "createdAt": "2025-10-19T02:14:45.166Z",
+      "deliveryNotes": "",
+      "id": 1760840085166,
+      "name": "Техноград",
+      "notes": "",
+      "type": "bad"
+    },
+    {
+      "createdAt": "2025-10-19T02:15:03.481Z",
+      "deliveryNotes": "",
+      "id": 1760840103481,
+      "name": "Apple-Yard",
+      "notes": "",
+      "type": "bad"
+    },
+    {
+      "createdAt": "2025-10-19T02:15:20.824Z",
+      "deliveryNotes": "",
+      "id": 1760840120824,
+      "name": "Appell",
+      "notes": "",
+      "type": "bad"
+    },
+    {
+      "createdAt": "2025-10-19T02:15:48.356Z",
+      "deliveryNotes": "",
+      "id": 1760840148356,
+      "name": "iLandApple",
+      "notes": "",
+      "type": "bad"
+    },
+    {
+      "createdAt": "2025-10-19T02:16:04.384Z",
+      "deliveryNotes": "",
+      "id": 1760840164384,
+      "name": "BaZar.ru",
+      "notes": "",
+      "type": "bad"
+    }
+  ],
+  "orderHistory": [
+    {
+      "actualDeliveryDate": "2025-07-23",
+      "amount": 0,
+      "brand": "",
+      "cellNumber": "п",
+      "color": "",
+      "createdAt": "2025-07-23T07:20:53.196Z",
+      "customer": "",
+      "deliveryStatus": true,
+      "expectedDeliveryDate": "",
+      "hasClaim": false,
+      "hasInquiry": false,
+      "id": 1753255253196,
+      "isReturn": false,
+      "memory": "",
+      "model": "",
+      "movedToHistoryDate": "2025-07-23",
+      "orderNumber": "М",
+      "overallStatus": "Возврат",
+      "productLine": "",
+      "purchaseDate": "",
+      "pvzAddress": "М",
+      "pvzId": "1753255234125",
+      "quantity": 1,
+      "store": ""
+    },
+    {
+      "actualDeliveryDate": "2025-07-23",
+      "amount": 0,
+      "brand": "",
+      "cellNumber": " ",
+      "color": "",
+      "createdAt": "2025-07-23T07:28:23.911Z",
+      "customer": "М",
+      "deliveryStatus": true,
+      "expectedDeliveryDate": "",
+      "id": 1753255703911,
+      "isReturn": false,
+      "memory": "",
+      "model": "",
+      "movedToHistoryDate": "2025-07-23",
+      "orderNumber": "Мии",
+      "overallStatus": "Возврат Ян",
+      "productLine": "",
+      "purchaseDate": "",
+      "pvzAddress": "М",
+      "pvzId": "1753255234125",
+      "quantity": 1,
+      "statusDate": "2025-07-23T07:28:41.325Z",
+      "store": ""
+    },
+    {
+      "actualDeliveryDate": "2025-07-23",
+      "amount": 0,
+      "brand": "",
+      "cellNumber": "и",
+      "color": "",
+      "createdAt": "2025-07-23T07:44:22.181Z",
+      "customer": "",
+      "deliveryStatus": true,
+      "expectedDeliveryDate": "",
+      "id": 1753256662180,
+      "isReturn": true,
+      "memory": "",
+      "model": "",
+      "movedToHistoryDate": "2025-07-23",
+      "orderNumber": "Ррот",
+      "overallStatus": "Возврат Ян",
+      "previousStatus": "Готов",
+      "productLine": "",
+      "purchaseDate": "",
+      "pvzAddress": "М",
+      "pvzId": "1753255234125",
+      "quantity": 1,
+      "returnDate": "2025-07-23",
+      "statusDate": "2025-07-23T07:44:35.805Z",
+      "store": ""
+    }
+  ],
+  "toolsData": []
+}
